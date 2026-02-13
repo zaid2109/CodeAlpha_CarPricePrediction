@@ -1,0 +1,20 @@
+Car Price Prediction System
+========================================
+Enter car name (e.g., 'Maruti Swift'): Maruti Swift
+Enter manufacturing year (e.g., 2015): 2015
+Enter present price (in lakhs): 6.5
+Enter kilometers driven: 25000
+
+Fuel Type Options: Petrol, Diesel, CNG
+Enter fuel type: Petrol
+
+Selling Type Options: Dealer, Individual
+Enter selling type: Dealer
+
+Transmission Options: Manual, Automatic
+Enter transmission type: Manual
+
+Owner Options: 0, 1, 3
+Enter number of previous owners: 0
+
+Predicted Selling Price: ₹5.30 lakhs
